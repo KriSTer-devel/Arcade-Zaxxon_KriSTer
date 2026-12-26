@@ -1,0 +1,23 @@
+{
+  "core_id": "zaxxon",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-Zaxxon_KriSTer",
+  "name": "Zaxxon",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-Zaxxon_MiSTer.git",
+  "upstream_commit": "0bc93064fe2a3a8418a096b0260f9a646fc79276",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_zaxxon_kv260.tcl",
+  "rtl_file_count": 8,
+  "pll": {
+    "vco_mhz": 1200.0,
+    "err_pct": 0.0,
+    "mult_f": 24.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 50.0,
+    "clk1_divide": 25,
+    "clk2_divide": 50
+  },
+  "verification_status": "XELAB + XSIM VERIFIED (pending Vivado .bit.bin + morning KV260 HDMI test)",
+  "hdmi_status": "xvhdl/xvlog/xelab/xsim clean (24.000MHz PLL, 0.000% err), ADC_BUS fixed"
+}
